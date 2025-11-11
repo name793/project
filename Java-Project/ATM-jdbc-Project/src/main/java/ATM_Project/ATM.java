@@ -1,11 +1,6 @@
 package ATM_Project;
 
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
-import java.util.Scanner;
+
 
 public class ATM {
 
@@ -193,3 +188,4 @@ deposit() → increases balance (UPDATE account SET balance = balance + ?).
 withdraw() → checks balance, then subtracts money if sufficient funds.
 
 checkBalance() → fetches balance from DB and prints it.*/
+
